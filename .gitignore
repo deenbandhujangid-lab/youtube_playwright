@@ -1,0 +1,26 @@
+# Browser profile and session data
+browser/user_data/
+
+# Runtime output
+output/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Local backup copies
+*---.py
+*----.py
+*--.py
+
+# Generated spreadsheets
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
